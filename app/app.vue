@@ -222,18 +222,18 @@ useHead({
           <div
             class="marquee-content flex gap-12 py-4 text-7xl md:text-[10rem] font-black uppercase italic tracking-tighter"
           >
-            <span>Portofolio •</span>
-            <span>Portofolio •</span>
-            <span>Portofolio •</span>
-            <span>Portofolio •</span>
+            <span>Portfolio •</span>
+            <span>Portfolio •</span>
+            <span>Portfolio •</span>
+            <span>Portfolio •</span>
           </div>
           <div
             class="marquee-content flex gap-12 py-4 text-7xl md:text-[10rem] font-black uppercase italic tracking-tighter"
           >
-            <span>Portofolio •</span>
-            <span>Portofolio •</span>
-            <span>Portofolio •</span>
-            <span>Portofolio •</span>
+            <span>Portfolio •</span>
+            <span>Portfolio •</span>
+            <span>Portfolio •</span>
+            <span>Portfolio •</span>
           </div>
         </div>
       </section>
@@ -250,7 +250,7 @@ useHead({
           </h2>
           <span
             class="text-5xl font-black tracking-tighter italic text-[#000000]"
-            >Karya Terpilih</span
+            >PROJECTS</span
           >
         </div>
 
@@ -404,12 +404,22 @@ useHead({
                 <div
                   class="w-14 h-14 border-2 border-[#000000] rounded-full flex items-center justify-center hover:bg-[#000000] hover:text-white transition-all text-sm font-black uppercase transform hover:rotate-12"
                 >
-                  LN
+                  <a
+                    href="https://www.linkedin.com/in/kisrakap/?originalSubdomain=id"
+                    target="_blank"
+                    class="w-14 h-14 border-2 border-[#000000] rounded-full flex items-center justify-center hover:bg-[#000000] hover:text-white transition-all text-sm font-black uppercase transform hover:rotate-12"
+                    >LN</a
+                  >
                 </div>
                 <div
                   class="w-14 h-14 border-2 border-[#000000] rounded-full flex items-center justify-center hover:bg-[#000000] hover:text-white transition-all text-sm font-black uppercase transform hover:rotate-12"
                 >
-                  IG
+                  <a
+                    href="https://www.instagram.com/kisrakap"
+                    target="_blank"
+                    class="w-14 h-14 border-2 border-[#000000] rounded-full flex items-center justify-center hover:bg-[#000000] hover:text-white transition-all text-sm font-black uppercase transform hover:rotate-12"
+                    >IG</a
+                  >
                 </div>
               </div>
             </div>
@@ -443,11 +453,19 @@ useHead({
             <div
               class="flex gap-10 text-[11px] font-black uppercase tracking-widest"
             >
-              <a href="#" class="hover:opacity-60 transition-opacity"
+              <a
+                href="https://www.linkedin.com/in/kisrakap/?originalSubdomain=id"
+                target="_blank"
+                class="hover:opacity-60 transition-opacity"
                 >LinkedIn</a
               >
-              <a href="#" class="hover:opacity-60 transition-opacity">GitHub</a>
-              <a href="#" class="hover:opacity-60 transition-opacity"
+              <a
+                href="https://github.com/kisrakap"
+                target="_blank"
+                class="hover:opacity-60 transition-opacity"
+                >GitHub</a
+              >
+              <a href="" class="hover:opacity-60 transition-opacity"
                 >Resume PDF</a
               >
             </div>
